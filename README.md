@@ -19,9 +19,9 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ```
 Investment-Calculator-Application-React/
 └─Project-Photos/                      # Screenshots of the project deployment on Vercel for easy reference.
-└─public/                              # Logo.
+└─public/                              # Contains Vite logo.
 └─src/                                 # Main components directory.
-├    └─ assets/                        # Logo.
+├    └─ assets/                        # Logo for the application.
 ├    └─ components/                    # React components for the structure of the page and operating the calculator.
 ├        ├─ Header.jsx                   # Page header containing branding.
 ├        ├─ HeaderTitle.jsx              # Page header containing page title and subtitle.
